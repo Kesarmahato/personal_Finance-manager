@@ -7,7 +7,7 @@ import ForgotPassword from './Pages/Auth/ForgotPassword';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Home from './Pages/Home/Home';
 import SetAvatar from './Pages/Avatar/setAvatar';
-//test
+//test Hello kesar
 const App = () => {
   return (
     
